@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Programming Language</title>
+<style>
+Body{ font-family:Arial,sans-serif;
+Background-color:White;}
+.language-box{width:80%;padding:20px;
+border:1px;margin:10px auto ;
+border-radius:10px;}
+  .c-box { background-color: lightyellow; }
+  java.box { background-color: lightblue; }
+  .python-box { background-color: lightgreen;}
+  .javascript-box{ background-color:lavender;}
+   .PHP-box{ background-color:pink;}
+
+  h1 { text-align: center; color: black; }
+  h2 { margin-top: 0; }
+  p { font-size: 12px; color: #666; }
+</style>
+</head>
+<body>
+  <h1>Programming Language</h1>
+
+  <div class="c-box language-box ">
+    <h2>C</h2>
+    <p>C is high level programming language. It provides consistent and powerful interface for programming systems.</p>
+    <p>It is created by Dennis Ritchie in 1972 at Bell Laboratories, USA.</p>
+    
+  </div>
+<div class="java-box language-box ">
+  <h2>Java</h2>
+  <p>Object oriented programming language, platform independent, web development.</p>
+ 
+  <p>It is used for creating mobile and web apps, IoT, big data and cloud-based applications among other types.</p>
+</div>
+<div class="python-box language-box ">
+  <h2>Python</h2>
+  <p>Easy to learn, versatile and widely used in data science and machine learning.</p>
+  <p>Used for web development, automation, data analysis.</p>
+  <p>Python's clear syntax and extensive libraries make it popular choice for both beginners and experienced developers.</p>
+</div>
+<div class="javascript-box language-box ">
+  <h2>Javascript</h2>
+<p>JavaScript is a versatile, high-level programming language primarily known for enabling interactive and dynamic content on web pages.</p>
+<p> It is a core technology of the World Wide Web, alongside HTML for structure and CSS for styling.</p>
+<p>Key characteristics include its interpreted nature, dynamic typing, and event-driven programming model, which make it well-suited for web-based interactions.</p>
+</div>
+<div class="PHP-box language-box ">
+  <h2>PHP</h2>
+PHP, standing for PHP: Hypertext Preprocessor (originally Personal Home Page), is a widely-used open-source server-side scripting language primarily designed for web development. It is embedded within HTML and executed on the web server, generating dynamic web page content before being sent to the client's browser. 
+</div>
+
+
+</body>
+</html>
+
